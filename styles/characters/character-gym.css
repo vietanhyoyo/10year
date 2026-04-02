@@ -1,0 +1,433 @@
+:root {
+  --skin: #ffc685;
+  --skin-soft: #f5b87c;
+  --hair: #302a39;
+  --hair-deep: #26202f;
+  --tank: #e7362f;
+  --tank-shadow: #cc2f29;
+  --shorts: #2d2738;
+  --shorts-shadow: #241f2d;
+  --shoe: #312d43;
+  --shoe-sole: #cfd2e0;
+  --dumbbell: #2f2a38;
+  --dumbbell-dark: #24202d;
+  --line: #2b2b34;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: transparent;
+  overflow: hidden;
+}
+
+.character {
+  position: relative;
+  width: 250px;
+  height: 420px;
+  margin: 10px auto 0;
+}
+
+.hair-back {
+  position: absolute;
+  left: 48px;
+  top: 44px;
+  width: 154px;
+  height: 102px;
+  border-radius: 78px 78px 28px 26px;
+  background: var(--hair);
+  z-index: 1;
+}
+
+.head {
+  position: absolute;
+  left: 54px;
+  top: 56px;
+  width: 142px;
+  height: 130px;
+  border-radius: 48% 48% 46% 46%;
+  background: var(--skin);
+  box-shadow: inset 0 -7px 0 rgba(240, 175, 108, 0.34);
+  z-index: 2;
+}
+
+.ear {
+  position: absolute;
+  top: 56px;
+  width: 24px;
+  height: 38px;
+  background: var(--skin);
+  border-radius: 50%;
+}
+
+.ear-left {
+  left: -14px;
+}
+
+.ear-right {
+  right: -14px;
+}
+
+.hair {
+  position: absolute;
+  inset: 0 auto auto 0;
+  width: 100%;
+  height: 66px;
+  border-radius: 82px 82px 24px 20px;
+  background: var(--hair);
+}
+
+.bang {
+  position: absolute;
+  background: var(--hair-deep);
+}
+
+.bang-main {
+  left: 10px;
+  top: 20px;
+  width: 90px;
+  height: 32px;
+  border-radius: 0 0 74px 26px;
+  transform: rotate(-16deg);
+}
+
+.bang-side {
+  right: 10px;
+  top: 16px;
+  width: 28px;
+  height: 48px;
+  border-radius: 0 24px 18px 0;
+  transform: rotate(12deg);
+}
+
+.eye {
+  position: absolute;
+  top: 64px;
+  width: 16px;
+  height: 28px;
+  border-radius: 999px;
+  background: var(--line);
+}
+
+.eye-left {
+  left: 38px;
+}
+
+.eye-right {
+  right: 38px;
+}
+
+.nose {
+  position: absolute;
+  left: 50%;
+  top: 82px;
+  width: 14px;
+  height: 8px;
+  transform: translateX(-50%);
+  border-radius: 999px;
+  background: #efb172;
+}
+
+.smile {
+  position: absolute;
+  left: 50%;
+  bottom: 28px;
+  width: 34px;
+  height: 16px;
+  transform: translateX(-50%);
+  border: 5px solid var(--line);
+  border-top: 0;
+  border-left-color: transparent;
+  border-right-color: transparent;
+  border-bottom-left-radius: 30px 18px;
+  border-bottom-right-radius: 30px 18px;
+}
+
+.neck {
+  position: absolute;
+  left: 108px;
+  top: 168px;
+  width: 32px;
+  height: 20px;
+  border-radius: 0 0 14px 14px;
+  background: var(--skin-soft);
+  z-index: 1;
+}
+
+.body {
+  position: absolute;
+  left: 69px;
+  top: 182px;
+  width: 112px;
+  height: 112px;
+  z-index: 3;
+}
+
+.tank {
+  position: absolute;
+  inset: 0;
+  border-radius: 14px 14px 10px 10px;
+  background: var(--tank);
+  box-shadow: inset 0 -6px 0 var(--tank-shadow);
+}
+
+.tank::before,
+.tank::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  width: 26px;
+  height: 24px;
+  background: var(--skin);
+  border-bottom-left-radius: 24px;
+  border-bottom-right-radius: 24px;
+}
+
+.tank::before {
+  left: -3px;
+}
+
+.tank::after {
+  right: -3px;
+}
+
+.arm {
+  position: absolute;
+  top: 8px;
+  width: 72px;
+  height: 72px;
+  z-index: 4;
+}
+
+.arm-left {
+  left: -58px;
+}
+
+.arm-right {
+  right: -58px;
+}
+
+.upper-arm {
+  position: absolute;
+  top: 10px;
+  width: 66px;
+  height: 24px;
+  border-radius: 14px;
+  background: var(--skin);
+}
+
+.arm-left .upper-arm {
+  left: 8px;
+  transform: rotate(-58deg);
+  transform-origin: right center;
+}
+
+.arm-right .upper-arm {
+  right: 8px;
+  transform: rotate(58deg);
+  transform-origin: left center;
+}
+
+.hand {
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--skin);
+}
+
+.arm-left .hand {
+  left: 16px;
+  top: 18px;
+}
+
+.arm-right .hand {
+  right: 16px;
+  top: 18px;
+}
+
+.dumbbell {
+  position: absolute;
+  top: 2px;
+  width: 52px;
+  height: 30px;
+}
+
+.dumbbell-left {
+  left: -4px;
+}
+
+.dumbbell-right {
+  right: -4px;
+}
+
+.plate,
+.bar {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.plate {
+  width: 14px;
+  height: 24px;
+  border-radius: 8px;
+  background: var(--dumbbell);
+  box-shadow: inset -3px 0 0 var(--dumbbell-dark);
+}
+
+.plate-a {
+  left: 0;
+}
+
+.plate-b {
+  right: 0;
+}
+
+.bar {
+  left: 10px;
+  right: 10px;
+  height: 8px;
+  border-radius: 999px;
+  background: #4a4357;
+}
+
+.shorts {
+  position: absolute;
+  left: 82px;
+  top: 278px;
+  width: 86px;
+  height: 40px;
+  border-radius: 0 0 8px 8px;
+  background: var(--shorts);
+  box-shadow: inset 0 -4px 0 var(--shorts-shadow);
+  z-index: 3;
+}
+
+.legs {
+  position: absolute;
+  left: 82px;
+  top: 306px;
+  width: 86px;
+  height: 90px;
+  z-index: 2;
+}
+
+.leg {
+  position: absolute;
+  top: 0;
+  width: 20px;
+  height: 54px;
+  border-radius: 0 0 12px 12px;
+  background: var(--skin);
+  transform-origin: top center;
+  animation: walk-leg-gym 0.72s ease-in-out infinite;
+}
+
+.leg-left {
+  left: 14px;
+}
+
+.leg-right {
+  right: 14px;
+  animation-delay: -0.36s;
+}
+
+.shoe {
+  position: absolute;
+  bottom: 0;
+  width: 34px;
+  height: 20px;
+  border-radius: 16px 16px 10px 10px;
+  background: var(--shoe);
+  box-shadow: inset 0 -3px 0 rgba(0, 0, 0, 0.12);
+  animation: walk-shoe-gym 0.72s ease-in-out infinite;
+}
+
+.shoe::after {
+  content: "";
+  position: absolute;
+  left: 2px;
+  right: 2px;
+  bottom: 0;
+  height: 4px;
+  border-radius: 0 0 10px 10px;
+  background: var(--shoe-sole);
+}
+
+.shoe-left {
+  left: 0;
+}
+
+.shoe-right {
+  right: 0;
+  animation-delay: -0.36s;
+}
+
+.lace {
+  position: absolute;
+  left: 8px;
+  right: 8px;
+  height: 2px;
+  border-radius: 999px;
+  background: #dce0f0;
+  z-index: 1;
+}
+
+.lace-1 {
+  top: 6px;
+}
+
+.lace-2 {
+  top: 10px;
+}
+
+.lace-3 {
+  top: 14px;
+}
+
+.shadow {
+  position: absolute;
+  left: 62px;
+  bottom: 18px;
+  width: 126px;
+  height: 18px;
+  border-radius: 50%;
+  background: rgba(91, 88, 120, 0.15);
+}
+
+@keyframes walk-leg-gym {
+  0%,
+  100% {
+    transform: rotate(8deg) translateY(0);
+  }
+
+  50% {
+    transform: rotate(-8deg) translateY(2px);
+  }
+}
+
+@keyframes walk-shoe-gym {
+  0%,
+  100% {
+    transform: rotate(-4deg) translateY(0);
+  }
+
+  50% {
+    transform: rotate(4deg) translateY(2px);
+  }
+}
+
+@media (max-width: 520px) {
+  .character {
+    transform: scale(0.92);
+    transform-origin: top center;
+    margin-top: 6px;
+  }
+}

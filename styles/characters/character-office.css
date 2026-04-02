@@ -1,0 +1,469 @@
+:root {
+  --skin: #ffc685;
+  --skin-soft: #f5b87c;
+  --hair: #363042;
+  --hair-deep: #2d2737;
+  --shirt: #78bdf6;
+  --shirt-shadow: #5ea8e7;
+  --tie: #1f57b5;
+  --pant: #465176;
+  --pant-shadow: #38425f;
+  --shoe: #2d293c;
+  --line: #2b2b34;
+  --lanyard: #272433;
+  --badge: #fff1b6;
+  --badge-top: #8bc6f4;
+  --clipboard: #b87a47;
+  --clipboard-dark: #916038;
+  --pencil: #ffcb37;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: transparent;
+  overflow: hidden;
+}
+
+.character {
+  position: relative;
+  width: 250px;
+  height: 420px;
+  margin: 10px auto 0;
+}
+
+.hair-back {
+  position: absolute;
+  left: 48px;
+  top: 42px;
+  width: 154px;
+  height: 112px;
+  border-radius: 80px 80px 32px 28px;
+  background: var(--hair);
+  z-index: 1;
+}
+
+.head {
+  position: absolute;
+  left: 54px;
+  top: 56px;
+  width: 142px;
+  height: 132px;
+  border-radius: 48% 48% 46% 46%;
+  background: var(--skin);
+  box-shadow: inset 0 -7px 0 rgba(240, 175, 108, 0.34);
+  z-index: 2;
+}
+
+.ear {
+  position: absolute;
+  top: 56px;
+  width: 24px;
+  height: 38px;
+  background: var(--skin);
+  border-radius: 50%;
+}
+
+.ear-left {
+  left: -14px;
+}
+
+.ear-right {
+  right: -14px;
+}
+
+.hair {
+  position: absolute;
+  inset: 0 auto auto 0;
+  width: 100%;
+  height: 68px;
+  border-radius: 82px 82px 24px 20px;
+  background: var(--hair);
+}
+
+.bang {
+  position: absolute;
+  background: var(--hair-deep);
+}
+
+.bang-main {
+  left: 8px;
+  top: 22px;
+  width: 88px;
+  height: 34px;
+  border-radius: 0 0 70px 24px;
+  transform: rotate(-18deg);
+}
+
+.bang-side {
+  right: 10px;
+  top: 18px;
+  width: 26px;
+  height: 54px;
+  border-radius: 0 22px 18px 0;
+  transform: rotate(8deg);
+}
+
+.eye {
+  position: absolute;
+  top: 66px;
+  width: 16px;
+  height: 28px;
+  background: var(--line);
+  border-radius: 999px;
+}
+
+.eye-left {
+  left: 38px;
+}
+
+.eye-right {
+  right: 38px;
+}
+
+.nose {
+  position: absolute;
+  left: 50%;
+  top: 84px;
+  width: 14px;
+  height: 8px;
+  transform: translateX(-50%);
+  border-radius: 999px;
+  background: #efb172;
+}
+
+.smile {
+  position: absolute;
+  left: 50%;
+  bottom: 30px;
+  width: 34px;
+  height: 16px;
+  transform: translateX(-50%);
+  border: 5px solid var(--line);
+  border-top: 0;
+  border-left-color: transparent;
+  border-right-color: transparent;
+  border-bottom-left-radius: 30px 18px;
+  border-bottom-right-radius: 30px 18px;
+}
+
+.neck {
+  position: absolute;
+  left: 109px;
+  top: 170px;
+  width: 30px;
+  height: 18px;
+  border-radius: 0 0 14px 14px;
+  background: var(--skin-soft);
+  z-index: 1;
+}
+
+.body {
+  position: absolute;
+  left: 64px;
+  top: 182px;
+  width: 122px;
+  height: 128px;
+  z-index: 3;
+}
+
+.shirt {
+  position: absolute;
+  inset: 0;
+  border-radius: 18px 18px 14px 14px;
+  background: var(--shirt);
+  box-shadow: inset 0 -6px 0 var(--shirt-shadow);
+}
+
+.collar {
+  position: absolute;
+  top: 0;
+  width: 30px;
+  height: 24px;
+  background: #c6e7ff;
+}
+
+.collar-left {
+  left: 32px;
+  clip-path: polygon(0 0, 100% 0, 68% 100%, 18% 58%);
+}
+
+.collar-right {
+  right: 32px;
+  clip-path: polygon(0 0, 100% 0, 82% 58%, 32% 100%);
+}
+
+.tie {
+  position: absolute;
+  left: 48px;
+  top: 10px;
+  width: 26px;
+  height: 60px;
+  background: var(--tie);
+  clip-path: polygon(50% 0, 78% 16%, 60% 100%, 40% 100%, 22% 16%);
+}
+
+.lanyard {
+  position: absolute;
+  top: 12px;
+  width: 4px;
+  height: 54px;
+  border-radius: 999px;
+  background: var(--lanyard);
+}
+
+.lanyard-left {
+  left: 50px;
+  transform: rotate(24deg);
+  transform-origin: top center;
+}
+
+.lanyard-right {
+  right: 50px;
+  transform: rotate(-24deg);
+  transform-origin: top center;
+}
+
+.badge {
+  position: absolute;
+  left: 50%;
+  top: 54px;
+  width: 26px;
+  height: 34px;
+  transform: translateX(-50%);
+  border-radius: 4px;
+  background: var(--badge);
+  box-shadow: 0 2px 0 rgba(0, 0, 0, 0.06);
+}
+
+.badge-top {
+  position: absolute;
+  left: 4px;
+  right: 4px;
+  top: 4px;
+  height: 10px;
+  border-radius: 999px;
+  background: var(--badge-top);
+}
+
+.badge-bottom {
+  position: absolute;
+  left: 6px;
+  right: 6px;
+  bottom: 6px;
+  height: 10px;
+  border-radius: 2px;
+  background: rgba(150, 118, 71, 0.35);
+}
+
+.arm {
+  position: absolute;
+  top: 42px;
+  width: 42px;
+  height: 68px;
+  z-index: 3;
+}
+
+.arm-left {
+  left: -8px;
+}
+
+.arm-right {
+  right: -10px;
+}
+
+.sleeve {
+  position: absolute;
+  inset: 0;
+  border-radius: 18px;
+  background: var(--shirt);
+  box-shadow: inset 0 -5px 0 var(--shirt-shadow);
+}
+
+.arm-left .sleeve {
+  transform: rotate(18deg);
+  transform-origin: right center;
+}
+
+.arm-right .sleeve {
+  transform: rotate(-6deg);
+  transform-origin: left center;
+}
+
+.hand {
+  position: absolute;
+  width: 22px;
+  height: 22px;
+  border-radius: 12px;
+  background: var(--skin);
+  bottom: -2px;
+}
+
+.hand-left {
+  left: 10px;
+}
+
+.hand-right {
+  right: 0;
+}
+
+.pencil {
+  position: absolute;
+  left: -4px;
+  top: 14px;
+  width: 14px;
+  height: 54px;
+  border-radius: 8px;
+  background: var(--pencil);
+  transform: rotate(26deg);
+  box-shadow: inset -3px 0 0 rgba(255, 165, 0, 0.26);
+}
+
+.pencil-tip {
+  position: absolute;
+  left: 2px;
+  top: -6px;
+  width: 10px;
+  height: 10px;
+  border-radius: 4px 4px 2px 2px;
+  background: #c7b08f;
+}
+
+.pencil-cap {
+  position: absolute;
+  left: 2px;
+  bottom: -2px;
+  width: 10px;
+  height: 8px;
+  border-radius: 3px;
+  background: #9a9a9a;
+}
+
+.clipboard {
+  position: absolute;
+  right: -2px;
+  top: 8px;
+  width: 42px;
+  height: 56px;
+  border-radius: 4px;
+  background: var(--clipboard);
+  transform: rotate(10deg);
+  box-shadow: inset 0 -4px 0 var(--clipboard-dark);
+}
+
+.clip {
+  position: absolute;
+  left: 13px;
+  top: -3px;
+  width: 16px;
+  height: 8px;
+  border-radius: 4px;
+  background: #9a9a9a;
+}
+
+.belt {
+  position: absolute;
+  left: 92px;
+  top: 302px;
+  width: 68px;
+  height: 10px;
+  border-radius: 4px;
+  background: #3d3749;
+  z-index: 3;
+}
+
+.belt::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 1px;
+  width: 12px;
+  height: 8px;
+  transform: translateX(-50%);
+  border-radius: 2px;
+  background: #ecd884;
+}
+
+.legs {
+  position: absolute;
+  left: 82px;
+  top: 304px;
+  width: 86px;
+  height: 94px;
+  z-index: 2;
+}
+
+.leg {
+  position: absolute;
+  top: 0;
+  width: 28px;
+  height: 62px;
+  background: var(--pant);
+  box-shadow: inset 0 -6px 0 var(--pant-shadow);
+  transform-origin: top center;
+  animation: walk-leg-office 0.72s ease-in-out infinite;
+}
+
+.leg-left {
+  left: 8px;
+}
+
+.leg-right {
+  right: 8px;
+  animation-delay: -0.36s;
+}
+
+.shoe {
+  position: absolute;
+  bottom: 0;
+  width: 36px;
+  height: 18px;
+  border-radius: 18px 18px 12px 12px;
+  background: var(--shoe);
+  animation: walk-shoe-office 0.72s ease-in-out infinite;
+}
+
+.shoe-left {
+  left: 0;
+}
+
+.shoe-right {
+  right: 0;
+  animation-delay: -0.36s;
+}
+
+@keyframes walk-leg-office {
+  0%,
+  100% {
+    transform: rotate(9deg) translateY(0);
+  }
+
+  50% {
+    transform: rotate(-9deg) translateY(2px);
+  }
+}
+
+@keyframes walk-shoe-office {
+  0%,
+  100% {
+    transform: rotate(-4deg) translateY(0);
+  }
+
+  50% {
+    transform: rotate(4deg) translateY(2px);
+  }
+}
+
+@media (max-width: 520px) {
+  .character {
+    transform: scale(0.92);
+    transform-origin: top center;
+    margin-top: 4px;
+  }
+}

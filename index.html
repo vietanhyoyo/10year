@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nhân vật CSS</title>
+    <link rel="stylesheet" href="./styles/main.css" />
+  </head>
+  <body>
+    <main class="stage">
+      <section class="card">
+        <p class="eyebrow">HTML + CSS</p>
+        <h1>Không gian di chuyển cho 6 nhân vật</h1>
+        <p class="description">
+          Các nhân vật được đặt vào cùng một sân khấu và tự di chuyển trên màn hình.
+          Bạn vẫn có thể chỉnh riêng ở các file `character*.html` và `character*.css`.
+        </p>
+
+        <div class="stage-meta">
+          <div><span>Nhân vật:</span> <strong>6</strong></div>
+          <div><span>Chế độ:</span> <strong>Tự di chuyển</strong></div>
+        </div>
+
+        <section id="world" class="world" aria-label="Khu vực nhân vật di chuyển">
+          <div class="sky-deco deco-left"></div>
+          <div class="sky-deco deco-right"></div>
+          <div class="sun-glow" aria-hidden="true"></div>
+
+          <div
+            class="actor actor-male"
+            data-speed-x="72"
+            data-speed-y="22"
+            data-base-y="0"
+            aria-label="Nhân vật nam"
+          >
+            <iframe
+              class="actor-frame"
+              src="./characters/character.html"
+              title="Nhân vật doanh nhân hoạt hình"
+              scrolling="no"
+              tabindex="-1"
+            ></iframe>
+          </div>
+
+          <div
+            class="actor actor-female"
+            data-speed-x="-58"
+            data-speed-y="18"
+            data-base-y="-8"
+            aria-label="Nhân vật nữ"
+          >
+            <iframe
+              class="actor-frame"
+              src="./characters/character-female.html"
+              title="Nhân vật nữ công sở hoạt hình"
+              scrolling="no"
+              tabindex="-1"
+            ></iframe>
+          </div>
+
+          <div
+            class="actor actor-tech"
+            data-speed-x="66"
+            data-speed-y="20"
+            data-base-y="-4"
+            aria-label="Nhân vật kỹ sư phần mềm"
+          >
+            <iframe
+              class="actor-frame"
+              src="./characters/character-tech.html"
+              title="Nhân vật kỹ sư phần mềm hoạt hình"
+              scrolling="no"
+              tabindex="-1"
+            ></iframe>
+          </div>
+
+          <div
+            class="actor actor-office"
+            data-speed-x="-62"
+            data-speed-y="19"
+            data-base-y="-2"
+            aria-label="Nhân vật nhân viên văn phòng"
+          >
+            <iframe
+              class="actor-frame"
+              src="./characters/character-office.html"
+              title="Nhân vật nhân viên văn phòng hoạt hình"
+              scrolling="no"
+              tabindex="-1"
+            ></iframe>
+          </div>
+
+          <div
+            class="actor actor-gym"
+            data-speed-x="54"
+            data-speed-y="17"
+            data-base-y="2"
+            aria-label="Nhân vật tập gym"
+          >
+            <iframe
+              class="actor-frame"
+              src="./characters/character-gym.html"
+              title="Nhân vật tập gym hoạt hình"
+              scrolling="no"
+              tabindex="-1"
+            ></iframe>
+          </div>
+
+          <div
+            class="actor actor-glasses"
+            data-speed-x="-52"
+            data-speed-y="18"
+            data-base-y="-4"
+            aria-label="Nhân vật nữ đeo kính"
+          >
+            <iframe
+              class="actor-frame"
+              src="./characters/character-glasses.html"
+              title="Nhân vật nữ đeo kính hoạt hình"
+              scrolling="no"
+              tabindex="-1"
+            ></iframe>
+          </div>
+
+          <div class="ground"></div>
+        </section>
+      </section>
+    </main>
+
+    <script src="./scripts/main.js"></script>
+  </body>
+</html>
